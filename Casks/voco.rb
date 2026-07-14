@@ -8,7 +8,7 @@ cask "voco" do
   desc "Private, on-device voice dictation & meeting notes"
   homepage "https://github.com/kashyaparun25/voco"
 
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
   depends_on arch: :arm64
 
   app "Voco.app"
